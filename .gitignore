@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.DS_Store
+.env
+venv/
+env/
+build/
+dist/
+*.spec
+*.log
+/secrets.*
+openai_api_key.txt
+# Mac and Linux junk files
+*.swp
+*.swo
+
+# IDEs
+.idea/
+.vscode/
+*.iml
